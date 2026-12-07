@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><title>CSS Transforms & Keyframe Animations</title>
+<style>
+@keyframes pulseBorder { 0% { border-color: #991b1b; } 50% { border-color:
+#2563eb; } 100% { border-color: #991b1b; } }
+.anim-card { border: 2px solid #991b1b; padding: 10px; animation: pulseBorder
+3s infinite; }
+.btn-anim { background: #1e293b; color: #fff; padding: 6px 14px; transition:
+transform 0.3s ease; }
+.btn-anim:hover { transform: scale(1.05) translateY(-2px); background:
+#991b1b; }
+</style>
+</head>
+<body>
+<div class="anim-card"><strong>Animated Announcement Card</strong> &nbsp;
+<button class="btn-anim">Explore</button></div>
+</body>
+</html>
