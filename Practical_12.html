@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><title>CSS Selectors & Specificity</title>
+<style>
+body { font-family: Georgia, serif; color: #1e293b; } /* Inheritance */
+p { color: gray; } /* Element selector (0,0,1) */
+.highlight { color: #1d4ed8; font-weight: bold; } /* Class selector (0,1,0) */
+#student-id { color: #991b1b; } /* ID selector overrides class (1,0,0) */
+div > span [data-role="leader") { background: #fef08a; padding: 2px 6px; } /*
+Combined + Attribute */
+</style>
+</head>
+<body>
+<div>
+<p id="student-id" class="highlight">Harkirat Singh Roll No:
+2610990298</p>
+<span data-role="leader">Course: 26CSE0106 (B.E. CSE)</span>
+</div>
+</body>
+</html>
